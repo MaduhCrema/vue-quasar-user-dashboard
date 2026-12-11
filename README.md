@@ -1,57 +1,124 @@
-# Teste de Frontend
+# User Management Dashboard
 
-🔗 **Preview do Projeto:**  
-https://maduhcrema.github.io/vue-quasar-user-dashboard
+A frontend application developed as part of a technical challenge, featuring user management, authentication, and interactive data visualization.
 
-## 📝 Descrição do Projeto
+<p align="center">
+  <a href="https://maduhcrema.github.io/vue-quasar-user-dashboard">
+    **Live Demo**
+  </a>
+</p>
 
-Este projeto é uma solução para um desafio técnico de frontend, desenvolvido com **Vue.js** e **Quasar Framework**. O objetivo é criar uma aplicação que permita o gerenciamento de usuários, incluindo as funcionalidades de cadastro, login, edição, exclusão e visualização de um **Dashboard interativo** com gráficos.
+## Overview
 
-A API utilizada é a [reqres.in](https://reqres.in), que serve como um serviço mock para simular operações de usuário (GET, POST, PUT), mantendo os dados apenas na memória.
+The project is a user management dashboard built with Vue 3, TypeScript, and Quasar Framework.
 
-### Funcionalidades implementadas:
+It provides an interface for authentication, user listing, and basic CRUD operations, alongside an interactive dashboard with charts generated from API data.
 
-✅ Tela de **login** com gerenciamento de sessão  
-✅ **Dashboard** após o login com gráficos interativos (Highcharts)  
-✅ Listagem de usuários com dados da API  
-✅ Cadastro de novo usuário (armazenado em memória)  
-✅ Edição e exclusão de usuários (em memória)  
-✅ Manutenção e destruição da sessão  
+The application integrates with [ReqRes](https://reqres.in/), a mock API service used to simulate user-related operations.
 
-> ℹ️ **Observação:** Como a API é apenas de testes, as alterações (cadastro, edição e exclusão) não são persistidas no backend, sendo tratadas apenas localmente no frontend.
+## Features
 
----
+- **Authentication** — Login interface with session token handling.
+- **Dashboard** — Overview of user data with summary information.
+- **Data Visualization** — Interactive charts using Highcharts.
+- **User Management** — List, create, edit, and delete users.
+- **API Integration** — HTTP requests using the native Fetch API.
+- **Component-Based Architecture** — Reusable Vue components and structured pages.
+- **Routing** — Navigation between authentication, dashboard, and user management views.
 
-## 🚀 Como Instalar e Executar o Projeto
+## Technologies
 
-### Instalar dependências
+- Vue 3
+- TypeScript
+- Quasar Framework
+- Highcharts
+- Vue Router
+- Vite
+- ReqRes API
 
-### 1. Clone o repositório
+## Project Structure
 
-```bash
-git clone https://github.com/MaduhCrema/vue-quasar-user-dashboard
-cd vue-quasar-user-dashboard
+```text
+src/
+├── boot/
+│   └── highcharts.ts
+├── components/
+│   ├── EssentialLink.vue
+│   ├── MyChart.vue
+│   └── ...
+├── layouts/
+│   └── MainLayout.vue
+├── pages/
+│   ├── IndexPage.vue
+│   ├── LoginPage.vue
+│   └── UserList.vue
+├── router/
+│   ├── index.ts
+│   └── routes.ts
+└── App.vue
 ```
 
-### 2. Instalação de dependências:
+## Getting Started
 
-```bash
-yarn install
-```
+### Prerequisites
 
-### 3. Execute o projeto em modo desenvolvimento
+- Node.js
+- Yarn
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/MaduhCrema/vue-quasar-user-dashboard.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd vue-quasar-user-dashboard
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   yarn install
+   ```
+
+### Development
+
+Start the development server:
 
 ```bash
 yarn dev
 ```
 
-### 4. Acesse no navegador:
-```bash
+The application will be available at:
+
+```text
 http://localhost:9000
 ```
 
-### 5. Dados para login (Disponibilizados pela API):
+### Production Build
+
+Generate the production build:
+
 ```bash
-    email: eve.holt@reqres.in
-    password: pistol
+yarn build
 ```
+
+## API and Data Persistence
+
+The application uses ReqRes as a mock backend for authentication and user operations.
+
+User creation, editing, and deletion are intended for demonstration purposes. Changes are not stored in a persistent application database and may be lost when the application state is reset.
+
+## Live Demo
+
+Explore the deployed application:
+
+[https://maduhcrema.github.io/vue-quasar-user-dashboard](https://maduhcrema.github.io/vue-quasar-user-dashboard)
+
+## Context
+
+Developed as a frontend technical challenge, focusing on Vue.js application development, component organization, API integration, and interactive data visualization.
